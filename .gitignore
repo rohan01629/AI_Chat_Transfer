@@ -1,0 +1,10 @@
+node_modules/
+build/
+.plasmo/
+dist/
+*.log
+.DS_Store
+tsconfig.tsbuildinfo
+.env
+.env.*
+!.env.example
